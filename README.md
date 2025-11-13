@@ -28,7 +28,6 @@ Ich bin ein vielseitiger Entwickler, spezialisiert auf:
 
 Ich erstelle **benutzerdefinierte** Softwarelösungen in verschiedenen Bereichen, um kreative Ideen umzusetzen:
 
-* **Web-Anwendungen:** Für Projekte, die eine Online-Präsenz benötigen.
 * **FiveM-Skripte:** Zur Erweiterung und Verbesserung der Spielerfahrung auf FiveM-Servern.
 * **Minecraft-Plugins:** Für individuelle Gameplay-Mechaniken und Server-Funktionen.
 * **Games (Unity/C#):** Von Grund auf entwickelte Spiele oder Prototypen.
