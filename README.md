@@ -41,7 +41,7 @@ Wenn du Fragen hast oder an einer Zusammenarbeit interessiert bist, kontaktiere 
 
 | Plattform | Kontakt-Information |
 | :--- | :--- |
-| 🎮 Discord | `TitanEcho | 248426614185000961` |
+| 🎮 Discord | titanEcho - 248426614185000961 |
 | 🔗 Website | **[Hier klicken](https://www.titanecho.xyz)** |
 | 📨 E-Mail | contact[at]titanecho[dot]de |
 
